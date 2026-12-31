@@ -6,7 +6,17 @@
   <title>BYUNGWOOK — Think in Systems</title>
   <meta name="description" content="이병욱, IT · AI 서비스 기획자. 복잡한 문제를, 작동하는 구조로. 현장의 문제를 화면과 작동하는 도구로 검증합니다." />
   <meta name="theme-color" content="#101112" />
-  <link rel="icon" href="data:," />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23101112%22/%3E%3Cpath d=%22M32 9 53 20 32 31 11 20z%22 fill=%22%23d6ff42%22/%3E%3Cpath d=%22M11 24 30 34v22L11 46z%22 fill=%22%23f4f4f0%22/%3E%3Cpath d=%22M53 24 34 34v22l19-10z%22 fill=%22%23a7aaad%22/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="images/icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="이병욱 | IT · AI 서비스 기획자" />
+  <meta property="og:description" content="복잡한 문제를, 작동하는 구조로. 현장의 문제를 화면과 작동하는 도구로 검증하는 IT · AI 서비스 기획자 이병욱의 포트폴리오입니다." />
+  <meta property="og:url" content="https://leebyungwook1016-pixel.github.io/" />
+  <meta property="og:image" content="https://leebyungwook1016-pixel.github.io/images/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
@@ -284,7 +294,7 @@
     }
     @media (max-width: 700px) {
       body { font-size: 16px; }
-      .top { padding: 8px var(--pad); } .logo { font-size: clamp(13px, 4vw, 16px); } .top nav { gap: 0; font-size: clamp(10px, 2.9vw, 12px); margin-right: -5px; } .top nav a { padding: 0 5px; }
+      .top { padding: 8px var(--pad); } .logo { font-size: clamp(13px, 4vw, 16px); } .top nav { gap: 0; font-size: clamp(11px, 2.9vw, 12px); margin-right: -4px; } .top nav a { padding: 0 4px; }
       .story { height: 640vh; }
       .intro { bottom: 118px; } .picker { left: var(--pad); bottom: 22px; justify-content: space-between; align-items: center; }
       #pick-open { text-align: left; grid-template-columns: auto auto 1fr; } .calm .intro { top: calc(100svh - 190px); } .calm .picker { top: calc(100svh - 92px); }
@@ -313,7 +323,23 @@
     }
     @media (max-width: 359px) { .logo { font-size: 11.5px; flex: none; } .top nav { margin-right: -8px; } .top nav a { padding: 0 2px; } }
     .poster .t-salvage-dome { overflow-wrap: normal; }
-    @media (max-width: 700px) { .poster .t-salvage-dome { font-size: clamp(8px, 2.6vw, 11px); left: 8px; right: 4px; } }
+    @media (max-width: 700px) { .poster .t-salvage-dome { font-size: clamp(9px, 2.8vw, 12px); left: 8px; right: 4px; } }
+    /* 좁은 화면에서는 본문이 메뉴 바로 밑을 지나간다. 뒤를 흐려 글자가 겹쳐 보이지 않게 한다 */
+    @media (max-width: 700px), (max-height: 500px) {
+      .top::before { content: ""; position: absolute; inset: 0 0 -10px; z-index: -1; background: rgba(16, 17, 18, .5); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); -webkit-mask: linear-gradient(#000 78%, transparent); mask: linear-gradient(#000 78%, transparent); transition: background .3s; }
+      .top.ink::before { background: rgba(244, 244, 240, .5); }
+      .top.bare::before { display: none; } /* 첫 장면은 글자가 겹치지 않는다 */
+    }
+    /* 가로로 눕힌 휴대폰: 높이가 400px도 안 되므로 붙박이 화면을 창 높이에 맞춘다 */
+    @media (max-height: 500px) and (min-width: 701px) {
+      .top { padding: 4px var(--pad); }
+      .frame, .outro .frame, .w5, .w6 { min-height: 0; }
+      .hud { bottom: 14px; } .chapter { bottom: 18px; } .chapter h2 { font-size: 46px; margin: 8px 0 8px -.04em; }
+      .w1 .frame { padding: 60px var(--pad) 14px; } .w1 .text { justify-content: flex-start; gap: 4px; } .w1 h2 { font-size: 38px; margin: 6px 0 8px; } .w1 .text p { font-size: 15px; line-height: 1.55; } .w1 .who { display: none; } .grow .screen { top: 18%; }
+      .w2 h2 { font-size: 54px; margin: 10px 0 14px; } .w2 .text { width: 420px; } .w2 .text p { font-size: 15px; line-height: 1.55; } .w2 figure { width: calc(56svh * var(--r)); } .w2 figcaption { margin-top: 6px; font-size: 14px; } .w2 .track { padding-top: 34px; }
+      .w4 .frame { padding: 58px var(--pad) 12px; gap: 12px 32px; } .w4 h2 { font-size: 34px; margin-top: 4px; } .w4 .paper .shot { height: calc(100svh - 160px); } .w4 .paper .shot img { height: 100%; object-fit: cover; } .sheet p { margin-top: 8px; font-size: 14px; line-height: 1.5; }
+      .outro-in { padding: 56px var(--pad) 12px; } .outro h2 { font-size: 36px; } .outro .line { margin: 6px 0 0; font-size: 17px; } .outro-foot { margin-top: 6px; padding-top: 6px; font-size: 13px; line-height: 1.45; }
+    }
   </style>
 </head>
 <body>
@@ -4468,7 +4494,7 @@ void main() {
             { tag: "02 · WEB TEST", images: [SHOTS.mansuwiHall], caption: "엘리베이터 1호기만 먼저 만든 웹 시험판입니다. 복도에 선 사람의 체형과 짐을 보고 태울지, 돌려보낼지 고릅니다." },
             { tag: "03 · RISK", images: [SHOTS.mansuwiOver], caption: "한계 무게를 넘기면 케이블이 상하기 시작합니다. 마지막에 탄 사람을 내릴지, 그대로 출발할지 골라야 합니다." },
             { tag: "04 · TEST NOTE", svgKey: "protoGrid", caption: "실제 플레이 테스트에서 초반 몰입과 반복 재미의 부족을 확인하고 핵심 루프를 재검토한 기록입니다." },
-            { tag: "05 · LEARNING", svgKey: "protoGrid", caption: "아트 작업보다 코어 루프의 재미를 먼저 검증하고, 불필요한 요소를 빨리 접는 판단을 익혔습니다." }
+            { tag: "05 · LEARNING", svgKey: "protoGrid", caption: "아트 작업보다 코어 루프의 재미를 먼저 검증하고, 불필요한 요소를 빨리 접는 판단을 익혔습니다. AI 코딩 도구와 함께 만들었고, 방향과 채택은 직접 해 보고 결정했습니다." }
           ]
         },
         {
@@ -4485,7 +4511,7 @@ void main() {
             { tag: "03 · SHOP", images: [SHOTS.mawShop], caption: "펭귄 상점에서 거품통, 물총, 긁개, 가방을 하나씩 삽니다. 글자로 가득했던 상점을 그림 칸으로 줄였습니다." },
             { tag: "04 · TRUCK", images: [SHOTS.mawTruck], caption: "때 속에 묻힌 부품 5개를 찾아 트럭을 고칩니다. 마지막 부품인 시동 열쇠는 이빨을 다 닦아야 나옵니다." },
             { tag: "05 · DECISION", svgKey: "protoGrid", caption: "처음에는 도구가 많고 화면이 답답했습니다. 빗자루를 빼 도구를 네 가지로 줄이고, 화면의 글자도 덜어 냈습니다." },
-            { tag: "06 · STATUS", svgKey: "protoGrid", caption: "1스테이지(이빨)까지 만들었습니다. 자동 시험으로는 이빨을 다 닦고 부품을 모두 찾는 데 16~17분이 걸렸고, 사람이 하는 시간은 아직 재지 않았습니다." }
+            { tag: "06 · STATUS", svgKey: "protoGrid", caption: "1스테이지(이빨)까지 만들었습니다. 자동 시험으로는 이빨을 다 닦고 부품을 모두 찾는 데 16~17분이 걸렸고, 사람이 하는 시간은 아직 재지 않았습니다. AI 코딩 도구와 함께 만들었고, 방향과 채택은 직접 해 보고 결정했습니다." }
           ]
         },
         {
@@ -4502,7 +4528,7 @@ void main() {
             { tag: "03 · DEFENSE", images: [SHOTS.salvageCharge], caption: "약점을 맞혀 돌진을 끊는 재미가 마지막 보스에만 있었습니다. 앞 단계만 해 보는 사람도 알 수 있게 2차 방어전의 큰 상어에도 넣었습니다." },
             { tag: "04 · CONTRACT", images: [SHOTS.salvageContract], caption: "잠수 전에 위험과 대가가 짝지어진 계약을 하나 고릅니다. 피 냄새는 상어가 40% 더 오는 대신 값비싼 심해 알 2개를 줍니다." },
             { tag: "05 · SALVAGE", images: [SHOTS.salvageCutting], caption: "바닥에 고정된 에너지 코어를 절단기로 떼어 내는 장면입니다. 60초 뒤 해치가 닫히기 전에 줄로 끌고 돌아와야 합니다." },
-            { tag: "06 · STATUS", svgKey: "protoGrid", caption: "잠수 3번과 방어전 3번을 처음부터 끝까지 할 수 있습니다. 봇은 짐이 걸리는 고장은 찾지만 재미있는지는 알려 주지 못합니다. 다른 사람에게 시켜 보는 시험은 아직 하지 않았습니다." }
+            { tag: "06 · STATUS", svgKey: "protoGrid", caption: "잠수 3번과 방어전 3번을 처음부터 끝까지 할 수 있습니다. 봇은 짐이 걸리는 고장은 찾지만 재미있는지는 알려 주지 못합니다. 다른 사람에게 시켜 보는 시험은 아직 하지 않았습니다. AI 코딩 도구와 함께 만들었고, 방향과 채택은 직접 해 보고 결정했습니다." }
           ]
         }
       ]
@@ -5952,7 +5978,7 @@ void main() {
       }
       // 밝은 화면 위에서는 메뉴 글자를 어둡게
       const bright = $$(".w1, .w3, .w4"), top = $(".top");
-      const ink = () => top.classList.toggle("ink", (HERO.white > 0.5 && near.home !== false && scrollY < $("#works").offsetTop) || bright.some(b => { const r = b.getBoundingClientRect(); return r.top <= 36 && r.bottom > 36; }));
+      const ink = () => { top.classList.toggle("bare", scrollY < $("#works").offsetTop - innerHeight); top.classList.toggle("ink", (HERO.white > 0.5 && near.home !== false && scrollY < $("#works").offsetTop) || bright.some(b => { const r = b.getBoundingClientRect(); return r.top <= 36 && r.bottom > 36; })); };
       gsap.ticker.add(ink);
       const bar = $(".progress");
       ScrollTrigger.create({ start: 0, end: "max", onUpdate: s => (bar.style.transform = `scaleX(${s.progress})`) });
