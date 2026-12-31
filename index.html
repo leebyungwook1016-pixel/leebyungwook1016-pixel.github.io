@@ -4458,7 +4458,7 @@ void main() {
           image: "",
           svgKey: "qaMatrix",
           slides: [
-            { tag: "01 · QA TEST", svgKey: "qaMatrix", caption: "입력 조건별로 정상·경계·오류 케이스를 나누고, PASS / FAIL / HOLD 상태를 재현 조건과 함께 기록했습니다. 아래 표는 기록 방식을 보여 주는 예시이며 실제 테스트 결과가 아닙니다." },
+            { tag: "01 · QA TEST", svgKey: "qaMatrix", caption: "입력 조건별로 정상·경계·오류 케이스를 나누고, PASS / FAIL / HOLD 상태를 재현 조건과 함께 기록했습니다. 아래 표는 나누는 방식을 보여 주려고 만든 예시이며, 회사의 테스트 문서가 아닙니다." },
             { tag: "02 · ERD", caption: "논리 ERD와 물리 ERD를 모델링했습니다. 회사의 데이터 구조라 그림은 싣지 않습니다." },
             { tag: "03 · RESEARCH", caption: "국내 대학의 AI 챗봇 도입 현황을 조사해 기능·연동·응대 범위를 비교하는 자료로 정리했습니다." }
           ]
@@ -4894,17 +4894,17 @@ void main() {
         </svg>`,
 
       qaMatrix: () => `
-        <svg viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg">
-          <rect width="960" height="540" fill="#090c11"/>
-          <text x="80" y="76" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="22" font-weight="700">QA 테스트 검증표</text>
-          <text x="880" y="76" text-anchor="end" fill="#9fb9ff" font-family="Pretendard,sans-serif" font-size="16">구조 예시 · 더미 데이터</text>
-          <rect x="80" y="104" width="800" height="44" rx="8" fill="#141a28"/>
-          <g fill="#f4f4f2" opacity="0.62" font-family="Pretendard,sans-serif" font-size="15"><text x="104" y="132">번호</text><text x="220" y="132">구분</text><text x="330" y="132">입력 조건</text><text x="764" y="132">결과</text></g>
-          <text x="104" y="190" fill="#9fb9ff" font-family="JetBrains Mono,monospace" font-size="15">TC-01</text><text x="220" y="190" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">정상</text><text x="330" y="190" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">의도에 맞는 질문 입력</text><rect x="744" y="167" width="84" height="32" rx="16" fill="#32d583" fill-opacity="0.16" stroke="#32d583" stroke-opacity="0.7"/><text x="786" y="188" text-anchor="middle" fill="#32d583" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">PASS</text><line x1="80" x2="880" y1="216" y2="216" stroke="#ffffff" stroke-opacity="0.1"/>
-          <text x="104" y="258" fill="#9fb9ff" font-family="JetBrains Mono,monospace" font-size="15">TC-02</text><text x="220" y="258" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">경계</text><text x="330" y="258" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">아주 긴 질문 입력</text><rect x="744" y="235" width="84" height="32" rx="16" fill="#32d583" fill-opacity="0.16" stroke="#32d583" stroke-opacity="0.7"/><text x="786" y="256" text-anchor="middle" fill="#32d583" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">PASS</text><line x1="80" x2="880" y1="284" y2="284" stroke="#ffffff" stroke-opacity="0.1"/>
-          <text x="104" y="326" fill="#9fb9ff" font-family="JetBrains Mono,monospace" font-size="15">TC-03</text><text x="220" y="326" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">경계</text><text x="330" y="326" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">빈 값으로 제출</text><rect x="744" y="303" width="84" height="32" rx="16" fill="#ff7675" fill-opacity="0.16" stroke="#ff7675" stroke-opacity="0.7"/><text x="786" y="324" text-anchor="middle" fill="#ff7675" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">FAIL</text><line x1="80" x2="880" y1="352" y2="352" stroke="#ffffff" stroke-opacity="0.1"/>
-          <text x="104" y="394" fill="#9fb9ff" font-family="JetBrains Mono,monospace" font-size="15">TC-04</text><text x="220" y="394" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">오류</text><text x="330" y="394" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">연결이 끊긴 상태</text><rect x="744" y="371" width="84" height="32" rx="16" fill="#32d583" fill-opacity="0.16" stroke="#32d583" stroke-opacity="0.7"/><text x="786" y="392" text-anchor="middle" fill="#32d583" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">PASS</text><line x1="80" x2="880" y1="420" y2="420" stroke="#ffffff" stroke-opacity="0.1"/>
-          <text x="104" y="462" fill="#9fb9ff" font-family="JetBrains Mono,monospace" font-size="15">TC-05</text><text x="220" y="462" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">기획</text><text x="330" y="462" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="17">답변 범위 밖의 질문</text><rect x="744" y="439" width="84" height="32" rx="16" fill="#febc2e" fill-opacity="0.16" stroke="#febc2e" stroke-opacity="0.7"/><text x="786" y="460" text-anchor="middle" fill="#febc2e" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700">HOLD</text><line x1="80" x2="880" y1="488" y2="488" stroke="#ffffff" stroke-opacity="0.1"/>
+        <svg viewBox="0 0 960 740" xmlns="http://www.w3.org/2000/svg">
+          <rect width="960" height="740" fill="#090c11"/>
+          <text x="60" y="74" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="32" font-weight="700">케이스 구분과 판정 기준</text>
+          <text x="900" y="74" text-anchor="end" fill="#9fb9ff" font-family="Pretendard,sans-serif" font-size="25">예시</text>
+          <text x="60" y="148" fill="#9fb9ff" font-family="Pretendard,sans-serif" font-size="27" font-weight="700">정상</text><text x="236" y="148" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="27">의도에 맞는 질문</text><line x1="60" x2="900" y1="174" y2="174" stroke="#ffffff" stroke-opacity="0.12"/>
+          <text x="60" y="218" fill="#9fb9ff" font-family="Pretendard,sans-serif" font-size="27" font-weight="700">경계</text><text x="236" y="218" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="27">아주 긴 질문, 빈 값</text><line x1="60" x2="900" y1="244" y2="244" stroke="#ffffff" stroke-opacity="0.12"/>
+          <text x="60" y="288" fill="#9fb9ff" font-family="Pretendard,sans-serif" font-size="27" font-weight="700">오류</text><text x="236" y="288" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="27">연결이 끊긴 상태</text><line x1="60" x2="900" y1="314" y2="314" stroke="#ffffff" stroke-opacity="0.12"/>
+          <text x="60" y="358" fill="#9fb9ff" font-family="Pretendard,sans-serif" font-size="27" font-weight="700">기획</text><text x="236" y="358" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="27">답변 범위 밖의 질문</text><line x1="60" x2="900" y1="384" y2="384" stroke="#ffffff" stroke-opacity="0.12"/>
+          <rect x="60" y="452" width="136" height="50" rx="25" fill="#32d583" fill-opacity="0.16" stroke="#32d583" stroke-opacity="0.7"/><text x="128" y="487" text-anchor="middle" fill="#32d583" font-family="Pretendard,sans-serif" font-size="25" font-weight="700">PASS</text><text x="236" y="487" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="27">의도대로 응답</text>
+          <rect x="60" y="528" width="136" height="50" rx="25" fill="#ff7675" fill-opacity="0.16" stroke="#ff7675" stroke-opacity="0.7"/><text x="128" y="563" text-anchor="middle" fill="#ff7675" font-family="Pretendard,sans-serif" font-size="25" font-weight="700">FAIL</text><text x="236" y="563" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="27">의도와 다름. 재현 조건을 함께 기록</text>
+          <rect x="60" y="604" width="136" height="50" rx="25" fill="#febc2e" fill-opacity="0.16" stroke="#febc2e" stroke-opacity="0.7"/><text x="128" y="639" text-anchor="middle" fill="#febc2e" font-family="Pretendard,sans-serif" font-size="25" font-weight="700">HOLD</text><text x="236" y="639" fill="#f4f4f2" font-family="Pretendard,sans-serif" font-size="27">기획 확인이 필요함</text>
         </svg>`,
 
       protoGrid: () => `
@@ -5462,7 +5462,7 @@ void main() {
       "cycle-ai": [[P, [0]], [W, ["관광 코스와 심박수 존 훈련을 하나의 선택 동선으로 엮었습니다."]], [F, [1, 2]], [R, [3]]],
       "hankki": [[P, [0]], [W, ["가맹점 찾기를 탐색 → 필터 → 상세 확인으로 단순화했습니다."]], [F, [1]], [R, ["QA 결함 11건 중 10건 해결", 2]]],
       "ocr": [[P, ["영수증을 장부로 옮길 때 생기는 중복 입력과 누락 항목."]], [W, ["중복은 표시하고, 빠진 번호는 따로 알려 줍니다."]], [F, [0, 1]], [R, [2]]],
-      "seedssoft": [[W, ["입력 조건별로 나눠 PASS / FAIL / HOLD로 기록했습니다."]], [F, [1, 2]], [R, [0]]],
+      "seedssoft": [["QA", [0]], ["ERD", [1]], ["RESEARCH", [2]]],
       "cli": [[W, ["원문에서 못 찾은 항목은 비워 두지 않고 그렇다고 표시합니다."]], [F, [0, 1]], [R, [2]]],
       "ops": [[P, [0]], [W, ["실제 작업자의 실수가 생기는 지점을 먼저 찾습니다.", 1, 2]]],
       "mansuwi": [[W, ["아트보다 코어 루프의 재미를 먼저 검증합니다.", 4]], [F, [0, 1, 2]], [R, [3]]],
